@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>精九传媒_数字内容整合营销_精九传媒品牌内容服务</title>
+<meta name="description" content="精九传媒专注数字内容整合营销，提供品牌内容策划、短视频制作、新媒体运营与整合传播服务，用内容驱动品牌增长。">
+<meta name="keywords" content="精九传媒,数字内容整合营销,短视频制作,新媒体运营,品牌内容策划">
+<meta name="theme-color" content="#123a6b">
+<link rel="canonical" href="https://www.jingjiumedia.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "精九传媒",
+  "alternateName": "精九传媒数字内容机构",
+  "url": "https://www.jingjiumedia.com/",
+  "description": "精九传媒是一家专注数字内容整合营销的传媒机构，提供品牌内容策划、短视频制作、新媒体运营与整合传播服务。",
+  "foundingDate": "2016",
+  "areaServed": "全国",
+  "slogan": "用内容驱动品牌增长",
+  "knowsAbout": ["数字内容整合营销","短视频制作","新媒体运营","品牌内容策划"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-900-9209",
+    "contactType": "商务合作",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a6b;
+  --brand-2:#1f6feb;
+  --accent:#f2a13b;
+  --ink:#1b2432;
+  --ink-2:#4a5568;
+  --line:#e2e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --ok:#1f9d6b;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,58,107,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand);margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 5vw}
+.section{padding:clamp(40px,6vw,76px) 0}
+.section-head{max-width:760px;margin-bottom:clamp(20px,3vw,36px)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);
+  background:rgba(31,111,235,.09);padding:4px 12px;border-radius:999px;margin-bottom:12px;font-weight:600;
+}
+.lead{color:var(--ink-2);font-size:1.02rem}
+
+/* 顶部栏 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-inner{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:1px}
+.logo .mark{
+  width:32px;height:32px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main-nav{margin-left:auto}
+nav.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:8px 11px;border-radius:9px;color:var(--ink);font-size:.93rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:rgba(31,111,235,.1);color:var(--brand);text-decoration:none}
+.nav-cta{
+  background:var(--brand);color:#fff !important;border-radius:10px;padding:9px 16px !important;font-weight:600;
+}
+.nav-cta:hover{background:#0d2c53 !important}
+.nav-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;font-size:.9rem;color:var(--brand);cursor:pointer;font-weight:600;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 82% -10%,rgba(31,111,235,.18),transparent 60%),
+    linear-gradient(160deg,#f4f8ff 0%,#eef3fb 55%,#f6f8fc 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center;padding:clamp(40px,7vw,88px) 0}
+.hero h1 span{color:var(--brand-2)}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 24px;padding:0;list-style:none}
+.hero-tags li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.86rem;color:var(--ink-2);
+}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:12px 22px;border-radius:11px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:#0d2c53;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid #c9d7ec}
+.btn-ghost:hover{background:#eef3fb;transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:0 18px 46px rgba(18,58,107,.18);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;padding:12px 16px;
+  box-shadow:var(--shadow);font-size:.86rem;color:var(--ink-2);border-left:4px solid var(--accent);
+}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.05rem}
+
+/* 数据条 */
+.stats{background:var(--brand);color:#e8f0fb}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:clamp(22px,3vw,34px) 0}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:#fff;letter-spacing:.5px}
+.stat span{font-size:.85rem;opacity:.85}
+
+/* 通用卡片网格 */
+.grid{display:grid;gap:clamp(16px,2.2vw,24px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(18px,2.4vw,26px);
+  box-shadow:0 2px 10px rgba(18,58,107,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d7ec}
+.card h3{margin-top:0}
+.card p:last-child{margin-bottom:0}
+.card .ico{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;margin-bottom:14px;
+  background:linear-gradient(135deg,rgba(31,111,235,.14),rgba(242,161,59,.16));color:var(--brand);font-weight:700;
+}
+.muted{color:var(--ink-2)}
+.small{font-size:.88rem}
+
+/* 服务详情 */
+.service-list{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,26px)}
+.service{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s;
+}
+.service:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.service img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.service-body{padding:clamp(16px,2.2vw,22px)}
+.service-body h3{margin-bottom:8px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;padding:0;list-style:none}
+.chips li{font-size:.78rem;color:var(--brand);background:rgba(31,111,235,.08);border-radius:999px;padding:3px 10px}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:11px 14px;border:1px solid #c9d7ec;border-radius:11px;font:inherit;
+  background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.tag-btn{
+  border:1px solid #c9d7ec;background:#fff;color:var(--ink-2);border-radius:999px;padding:8px 15px;
+  font:inherit;font-size:.86rem;cursor:pointer;transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.empty{
+  display:none;padding:28px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed #c9d7ec;border-radius:var(--radius);
+}
+.empty.show{display:block}
+
+/* 案例 */
+.case-meta{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.82rem;color:var(--ink-2);flex-wrap:wrap}
+.case-actions{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid #c9d7ec;background:#fff;color:var(--ink-2);border-radius:9px;padding:7px 13px;
+  font:inherit;font-size:.85rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:rgba(242,161,59,.14);border-color:var(--accent);color:#a86410;font-weight:600}
+.mini-btn.saved{background:rgba(31,157,107,.12);border-color:var(--ok);color:#137a52;font-weight:600}
+.mini-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* 观点 */
+.insight{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(18px,3vw,34px);align-items:start}
+.insight-main img{border-radius:var(--radius);aspect-ratio:16/9;object-fit:cover;margin-bottom:18px}
+.insight-side .card{margin-bottom:16px}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+.about-grid img{border-radius:var(--radius);aspect-ratio:5/4;object-fit:cover;box-shadow:var(--shadow)}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{position:relative;padding-left:26px;padding-bottom:18px;border-left:2px solid #dbe6f5;margin-left:6px}
+.timeline li:last-child{border-left-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--brand-2);box-shadow:0 0 0 4px #e8f0fb;
+}
+.timeline b{display:block;color:var(--brand)}
+
+/* FAQ */
+.faq{max-width:900px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;color:var(--brand);
+  padding:16px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f4f8ff}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-3px}
+.faq-q .chev{transition:transform .22s;color:var(--brand-2);flex:0 0 auto}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 18px 16px;color:var(--ink-2)}
+.faq-a.open{display:block}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#123a6b,#1f6feb);color:#eaf1fb;border-radius:0;
+}
+.cta-inner{display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:clamp(34px,5vw,58px) 0}
+.cta h2{color:#fff;margin-bottom:8px}
+.cta p{color:#d7e5f8;margin:0}
+.cta .btn-primary{background:#fff;color:var(--brand)}
+.cta .btn-primary:hover{background:#eef3fb}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* 页脚 */
+footer.site-footer{background:#0d1d33;color:#b9c6d8;padding:clamp(34px,5vw,54px) 0 26px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:24px}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:12px}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:8px}
+footer a{color:#b9c6d8}
+footer a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.83rem;color:#8fa2ba}
+.copy-link{background:none;border:1px solid rgba(255,255,255,.3);color:#dbe6f5;border-radius:8px;padding:5px 11px;font:inherit;cursor:pointer;font-size:.8rem}
+.copy-link:hover{background:rgba(255,255,255,.1)}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#0d1d33;color:#fff;
+  padding:12px 20px;border-radius:11px;font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(13,29,51,.55);display:none;z-index:110;
+  align-items:center;justify-content:center;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:clamp(20px,3vw,30px);
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin:12px 0 6px}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:10px 12px;border:1px solid #c9d7ec;border-radius:10px;font:inherit;background:#fbfdff;color:var(--ink);
+}
+.modal textarea{min-height:90px;resize:vertical}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);display:none;z-index:90;
+}
+.to-top.show{display:block}
+.to-top:hover{background:#0d2c53}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .insight{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{flex:1 1 100%;margin-left:0;display:none}
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:2px;padding:8px 0 4px}
+  nav.main-nav a{padding:11px 12px}
+  .grid-3,.grid-2,.service-list,.about-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .hero-badge{left:8px;bottom:10px}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-inner{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top" aria-label="精九传媒首页">
+      <span class="mark" aria-hidden="true">精</span>精九传媒
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" id="navToggle">菜单 ☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#services">内容服务</a></li>
+        <li><a href="#cases">传播案例</a></li>
+        <li><a href="#insight">行业观点</a></li>
+        <li><a href="#about">关于精九</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">数字内容整合营销机构</span>
+        <h1 id="hero-title">精九传媒：让<span>好内容</span>成为品牌增长的主引擎</h1>
+        <p class="lead">精九传媒成立于2016年，聚焦数字内容整合营销，以内容策划、短视频制作、新媒体运营与传播投放为一体，帮助品牌在注意力稀缺的时代被看见、被记住、被选择。我们相信，内容不是噪音，而是连接品牌与用户之间最稳定的桥梁。</p>
+        <ul class="hero-tags">
+          <li>品牌内容策划</li>
+          <li>短视频制作</li>
+          <li>新媒体运营</li>
+          <li>整合传播投放</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约内容诊断</a>
+          <a class="btn btn-ghost" href="#services">查看服务矩阵</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=70" alt="精九传媒内容策划团队在会议桌前讨论品牌内容方案" width="1200" height="900" loading="eager" fetchpriority="high">
+        <figcaption class="hero-badge"><strong>9 年内容实战</strong>服务品牌客户超 400 家</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="精九传媒服务数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>400+</b><span>累计服务品牌客户</span></div>
+      <div class="stat"><b>12,000+</b><span>年产原创内容素材</span></div>
+      <div class="stat"><b>38 亿</b><span>内容全网累计曝光</span></div>
+      <div class="stat"><b>96%</b><span>项目续约与转介绍率</span></div>
+    </div>
+  </section>
+
+  <!-- 内容服务 -->
+  <section class="section" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">内容服务</span>
+        <h2 id="services-title">精九传媒的四大内容服务方向</h2>
+        <p class="lead">从策略到执行，精九传媒把内容拆解为可被管理的流程：先想清楚说什么，再决定怎么说，最后用数据判断说得好不好。四条服务线彼此咬合，构成一套完整的内容增长系统。</p>
+      </div>
+
+      <div class="service-list">
+        <article class="service">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70" alt="精九传媒品牌内容策划工作坊现场白板讨论" width="900" height="506" loading="lazy">
+          <div class="service-body">
+            <h3>品牌内容策划</h3>
+            <p>精九传媒从品牌定位、用户洞察与内容资产盘点入手，建立品牌内容策略与年度选题地图，让每一次表达都指向同一个品牌印象。我们不做零散创意，而是搭建可持续的内容骨架。</p>
+            <ul class="chips"><li>品牌叙事</li><li>内容策略</li><li>选题地图</li></ul>
+          </div>
+        </article>
+
+        <article class="service">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70" alt="精九传媒短视频制作团队使用相机拍摄品牌短片" width="900" height="506" loading="lazy">
+          <div class="service-body">
+            <h3>短视频制作</h3>
+            <p>从脚本、分镜到拍摄与后期，精九传媒提供成体系的短视频制作能力，覆盖品牌片、产品片、人物访谈与信息流素材。我们强调叙事节奏与画面质感，让内容在开头三秒就抓住注意力。</p>
+            <ul class="chips"><li>脚本分镜</li><li>拍摄制作</li><li>信息流素材</li></ul>
+          </div>
+        </article>
+
+        <article class="service">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=70" alt="精九传媒新媒体运营团队查看数据看板与内容排期" width="900" height="506" loading="lazy">
+          <div class="service-body">
+            <h3>新媒体运营</h3>
+            <p>精九传媒以账号为阵地，负责内容排期、日常更新、评论区互动与数据复盘，把账号从"发内容"推进到"经营用户关系"。稳定输出比偶尔爆款更能积累品牌信任。</p>
+            <ul class="chips"><li>账号运营</li><li>内容排期</li><li>数据复盘</li></ul>
+          </div>
+        </article>
+
+        <article class="service">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=70" alt="精九传媒整合传播会议中讨论多平台投放方案" width="900" height="506" loading="lazy">
+          <div class="service-body">
+            <h3>整合传播投放</h3>
+            <p>内容做好之后，还要让人看见。精九传媒整合多平台资源，规划内容分发节奏与投放组合，用内容测试找到高效表达，再放大有效素材，让传播预算花在真正响应的位置。</p>
+            <ul class="chips"><li>分发策略</li><li>投放组合</li><li>效果归因</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 案例与筛选 -->
+  <section class="section" id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">传播案例</span>
+        <h2 id="cases-title">精九传媒近期内容项目精选</h2>
+        <p class="lead">以下是精九传媒为不同行业品牌提供的内容服务片段。点击标签可筛选，也可以直接输入关键词搜索。每个项目都从明确的内容目标出发，用可量化的方式复盘。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="caseSearch" class="small muted" style="flex:0 0 auto">搜索案例：</label>
+        <input id="caseSearch" type="search" placeholder="输入关键词，如 短视频、食品、运营" aria-label="搜索内容案例">
+        <button class="tag-btn" type="button" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="tag-btn" type="button" data-tag="短视频" aria-pressed="false">短视频</button>
+        <button class="tag-btn" type="button" data-tag="内容策划" aria-pressed="false">内容策划</button>
+        <button class="tag-btn" type="button" data-tag="新媒体运营" aria-pressed="false">新媒体运营</button>
+        <button class="tag-btn" type="button" data-tag="整合传播" aria-pressed="false">整合传播</button>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card case-item" data-tags="短视频 内容策划" data-title="城市文旅品牌短片">
+          <span class="eyebrow">短视频</span>
+          <h3>城市文旅品牌系列短片</h3>
+          <p>精九传媒为一座区域文旅品牌打造四季主题短片，以真实人物故事替代景点罗列，单季内容全网播放突破 2600 万，带动官方账号粉丝增长 4.2 倍。</p>
+          <div class="case-meta"><span>文旅行业 · 2025</span><span class="like-count">赞 128</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞</button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card case-item" data-tags="内容策划 整合传播" data-title="食品品牌内容升级">
+          <span class="eyebrow">内容策划</span>
+          <h3>新消费食品品牌内容升级</h3>
+          <p>围绕产品原料与工艺建立内容叙事，精九传媒策划 12 期"从田间到餐桌"专题，配合节点传播，帮助品牌完成从卖点到信任资产的转化。</p>
+          <div class="case-meta"><span>食品行业 · 2025</span><span class="like-count">赞 96</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞</button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card case-item" data-tags="新媒体运营" data-title="科技企业账号运营">
+          <span class="eyebrow">新媒体运营</span>
+          <h3>科技企业官方账号代运营</h3>
+          <p>精九传媒接手某科技企业公众号与视频号，重建选题机制与视觉规范，六个月内容平均完读率提升 68%，咨询线索月均增长 2.3 倍。</p>
+          <div class="case-meta"><span>科技行业 · 2026</span><span class="like-count">赞 154</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞</button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card case-item" data-tags="整合传播 短视频" data-title="家居品牌新品发布">
+          <span class="eyebrow">整合传播</span>
+          <h3>家居品牌新品整合传播</h3>
+          <p>以生活方式短视频为核心素材，精九传媒联动多平台达人分发，形成"内容种草—搜索承接—直播转化"链路，新品首发期曝光超 8000 万。</p>
+          <div class="case-meta"><span>家居行业 · 2025</span><span class="like-count">赞 87</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞</button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card case-item" data-tags="内容策划 新媒体运营" data-title="金融机构内容栏目">
+          <span class="eyebrow">内容策划</span>
+          <h3>金融机构科普内容栏目</h3>
+          <p>面对专业门槛高的金融内容，精九传媒以栏目化方式拆解晦涩知识，形成每周固定更新的科普矩阵，栏目累计阅读量破 1200 万，显著改善用户认知。</p>
+          <div class="case-meta"><span>金融行业 · 2026</span><span class="like-count">赞 73</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞</button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+
+        <article class="card case-item" data-tags="短视频 新媒体运营" data-title="服饰品牌直播内容">
+          <span class="eyebrow">短视频</span>
+          <h3>服饰品牌直播内容体系</h3>
+          <p>精九传媒为服饰品牌搭建直播前后短视频素材库，规范选品讲解模板与切片节奏，直播间平均停留时长提升 41%，素材复用率提升至 3.5 倍。</p>
+          <div class="case-meta"><span>服饰行业 · 2026</span><span class="like-count">赞 112</span></div>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞</button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="caseEmpty">没有找到匹配的案例，试试其他关键词，或点击"全部"查看全部内容案例。</p>
+    </div>
+  </section>
+
+  <!-- 行业观点 -->
+  <section class="section" id="insight" aria-labelledby="insight-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">行业观点</span>
+        <h2 id="insight-title">精九传媒对内容行业的持续观察</h2>
+        <p class="lead">内容行业变化很快，但有些判断相对稳定。精九传媒把日常项目中的观察整理成观点，与品牌方一起讨论内容如何真正产生价值。</p>
+      </div>
+
+      <div class="insight">
+        <article class="insight-main card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1100&q=70" alt="精九传媒编辑部桌面上摊开的选题规划笔记与笔记本电脑" width="1100" height="619" loading="lazy">
+          <h3>内容的价值，正在从"曝光"转向"信任"</h3>
+          <p>过去品牌衡量内容，习惯看播放量和阅读量；如今越来越多的客户开始追问：这条内容有没有让人更相信我们。精九传媒认为，这是内容行业一次重要的价值回归。曝光解决"被看到"，信任解决"被选择"，而后者往往需要更长期、更稳定的内容投入。</p>
+          <p>在具体做法上，精九传媒建议品牌建立三类内容底座：一类说明白"我们是谁"，一类解释"我们凭什么"，一类回答"我们能为你解决什么"。三类内容互相支撑，才不至于在热点来临时只剩跟风，在热点退去后一片空白。</p>
+          <p class="small muted">发布于 2026 年 11 月 · 精九传媒内容研究中心</p>
+          <div class="case-actions">
+            <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞</button>
+            <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            <button class="mini-btn copy-btn" type="button" data-copy="https://www.jingjiumedia.com/#insight">复制链接</button>
+          </div>
+        </article>
+
+        <div class="insight-side">
+          <article class="card">
+            <h3>短视频仍然有效，但门槛提高了</h3>
+            <p>用户对套路化表达越来越敏感。精九传媒在项目中反复验证：真实的人物、具体的场景、可被记住的细节，比华丽的转场更能留住人。制作水准是基础，叙事真诚是分水岭。</p>
+          </article>
+          <article class="card">
+            <h3>账号运营需要"节奏感"</h3>
+            <p>更新频率不是越高越好，而是要形成可预期的节奏。精九传媒通常建议先稳定输出，再考虑扩量；先用小成本测试选题，再把资源集中到验证有效的方向上。</p>
+          </article>
+          <article class="card">
+            <h3>整合传播的关键是"同一句话"</h3>
+            <p>多平台并不意味着一套内容复制粘贴。精九传媒的做法是保留核心主张不变，按平台语境调整表达方式，让用户在不同场景下听到同一句话的不同说法。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">关于精九</span>
+        <h2 id="about-title">一支把内容当作长期工程做的团队</h2>
+        <p>精九传媒成立于2016年，总部位于城市核心商务区，团队由策略、编导、摄影、后期、运营与投放成员组成。我们不喜欢把内容说成玄学，更愿意把它拆成可以被讨论、被优化、被复用的工作方法。</p>
+        <p>九年来，精九传媒服务过文旅、食品、科技、家居、金融、服饰等多个行业的品牌客户。项目规模有大有小，但我们坚持同一件事：在动笔和开机之前，先把问题问清楚。内容不是自嗨的表达，而是品牌与用户之间一次有目的的沟通。</p>
+        <ul class="timeline">
+          <li><b>2016 年</b>精九传媒成立，从品牌文案与内容策划起步。</li>
+          <li><b>2019 年</b>组建视频制作团队，形成策划与制作一体化能力。</li>
+          <li><b>2022 年</b>建立新媒体运营与数据复盘体系，服务客户突破 200 家。</li>
+          <li><b>2025 年</b>整合传播业务上线，精九传媒完成内容全链路布局。</li>
+          <li><b>2026 年</b>持续深耕内容质量，与更多品牌建立长期合作。</li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=70" alt="精九传媒团队成员在开放式办公区协作讨论内容项目" width="1000" height="800" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 团队与理念 -->
+  <section class="section" aria-labelledby="team-title" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">工作方式</span>
+        <h2 id="team-title">精九传媒如何与品牌一起工作</h2>
+        <p class="lead">好的合作不是甲方提需求、乙方交作业，而是双方对内容目标形成共识。精九传媒在项目启动阶段会做三件事，确保后续执行不跑偏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">01</div>
+          <h3>对齐内容目标</h3>
+          <p>先确认这次内容要解决什么问题：是建立认知、解释产品，还是承接转化。目标不同，内容形态和衡量方式完全不同。精九传媒会在启动会上把目标写成一句话，作为后续所有决策的锚点。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">02</div>
+          <h3>拆解内容资产</h3>
+          <p>盘点品牌已有的素材、故事、人物与数据，判断哪些可以直接用，哪些需要补拍或重写。精九传媒相信，大多数品牌并不缺内容素材，缺的是把素材组织成叙事的结构。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">03</div>
+          <h3>建立复盘机制</h3>
+          <p>内容发布不是终点。精九传媒会按周期回看数据与用户反馈，判断哪些表达有效、哪些需要调整，并把结论沉淀为下一轮的内容依据，让每一次投入都比上一次更准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于精九传媒合作的常见疑问</h2>
+        <p class="lead">以下是品牌方在咨询精九传媒时最常提出的问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精九传媒主要服务哪些类型的客户？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">精九传媒服务过文旅、食品、科技、家居、金融、服饰等行业的品牌，既有需要从零建立内容体系的成长型品牌，也有需要优化内容效率的成熟企业。我们不按行业挑客户，更看重品牌是否愿意把内容当作长期投入。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一个内容项目通常需要多长周期？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">内容策划类项目通常为 4 至 6 周，包含调研、策略与方案输出；短视频制作按条数计算，从脚本确认到成片约 2 至 3 周；新媒体运营为月度或季度服务，整合传播项目则根据节点排期确定。精九传媒会在报价前给出明确的时间表。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">精九传媒如何衡量内容效果？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">我们会结合内容目标设定指标：认知类内容看触达与完播，信任类内容看互动与搜索，转化类内容看线索与成交。精九传媒不主张用单一数据评判所有内容，而是建立分层指标，避免用曝光掩盖内容质量问题。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以只做短视频制作，不打包其他服务吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以。精九传媒的服务模块支持单独采购，也支持组合。如果品牌已有内容策略，只需要执行团队，我们可以直接进入脚本与制作环节；如果品牌希望从策略开始梳理，也可以选择全链路合作。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何与精九传媒取得联系？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a">可以通过页面底部的合作咨询入口提交需求，或直接拨打商务电话 400-900-9209。精九传媒会在一个工作日内回复，并安排一次免费的内容需求沟通，先了解问题，再讨论方案。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact" aria-labelledby="cta-title">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 id="cta-title">和精九传媒聊聊你的内容难题</h2>
+        <p>无论是一次品牌短片、一个长期账号，还是一套内容策略，精九传媒都愿意先听你说说现在卡在哪里。</p>
+      </div>
+      <div class="hero-actions">
+        <button class="btn btn-primary" type="button" id="openContact">提交合作需求</button>
+        <button class="btn btn-ghost" type="button" data-copy="https://www.jingjiumedia.com/#contact">复制联系方式</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div>
+      <h4>精九传媒</h4>
+      <p style="margin-bottom:10px">精九传媒 · 数字内容整合营销机构<br>用内容驱动品牌增长</p>
+      <p class="small">商务电话：400-900-9209<br>工作时间：周一至周五 09:30–18:30</p>
+    </div>
+    <div>
+      <h4>内容服务</h4>
+      <ul>
+        <li><a href="#services">品牌内容策划</a></li>
+        <li><a href="#services">短视频制作</a></li>
+        <li><a href="#services">新媒体运营</a></li>
+        <li><a href="#services">整合传播投放</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>了解精九</h4>
+      <ul>
+        <li><a href="#cases">传播案例</a></li>
+        <li><a href="#insight">行业观点</a></li>
+        <li><a href="#about">关于精九</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>保持联系</h4>
+      <p class="small">关注精九传媒的内容观察，获取选题思路与项目复盘。</p>
+      <button class="copy-link" type="button" data-copy="https://www.jingjiumedia.com/">复制官网链接</button>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 精九传媒 版权所有 · 内容驱动品牌增长</span>
+    <span>精九传媒关键词：数字内容整合营销 · 短视频制作 · 新媒体运营</span>
+  </div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="contactMask" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+  <div class="modal">
+    <h3 id="contactTitle">提交合作需求</h3>
+    <p class="small muted">留下你的联系方式与内容需求，精九传媒会在一个工作日内回复。</p>
+    <form id="contactForm">
+      <label for="cName">称呼</label>
+      <input id="cName" name="name" type="text" placeholder="如何称呼你" required>
+      <label for="cContact">联系方式</label>
+      <input id="cContact" name="contact" type="text" placeholder="手机号或邮箱" required>
+      <label for="cType">需求类型</label>
+      <select id="cType" name="type">
+        <option>品牌内容策划</option>
+        <option>短视频制作</option>
+        <option>新媒体运营</option>
+        <option>整合传播投放</option>
+        <option>还不确定，先聊聊</option>
+      </select>
+      <label for="cMsg">简单描述你的需求</label>
+      <textarea id="cMsg" name="message" placeholder="品牌行业、现阶段的困惑、期望的时间节点"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" type="button" id="closeContact">取消</button>
+        <button class="btn btn-primary" type="submit">提交需求</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('main-nav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-copy]');
+    if(!btn) return;
+    var text = btn.getAttribute('data-copy');
+    function done(){ showToast('链接已复制，可分享给同事'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var card = like.closest('.case-item, .insight-main');
+      var counter = card ? card.querySelector('.like-count') : null;
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        like.setAttribute('aria-pressed','false');
+        like.classList.remove('liked');
+        like.textContent = '👍 点赞';
+        if(counter){
+          var n = parseInt(counter.textContent.replace(/\D/g,''),10) || 0;
+          counter.textContent = '赞 ' + Math.max(0, n - 1);
+        }
+      } else {
+        like.setAttribute('aria-pressed','true');
+        like.classList.add('liked');
+        like.textContent = '已点赞';
+        if(counter){
+          var m = parseInt(counter.textContent.replace(/\D/g,''),10) || 0;
+          counter.textContent = '赞 ' + (m + 1);
+        }
+        showToast('感谢你的认可，已记录点赞');
+      }
+      return;
+    }
+    var save = e.target.closest('.save-btn');
+    if(save){
+      var on = save.getAttribute('aria-pressed') === 'true';
+      save.setAttribute('aria-pressed', on ? 'false' : 'true');
+      save.classList.toggle('saved', !on);
+      save.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏，稍后可在收藏夹查看');
+      return;
+    }
+  });
+
+  /* 案例筛选 + 搜索 */
+  var searchInput = document.getElementById('caseSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var caseItems = Array.prototype.slice.call(document.querySelectorAll('.case-item'));
+  var emptyBox = document.getElementById('caseEmpty');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    caseItems.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var title = item.getAttribute('data-title') || '';
+      var text = item.textContent.toLowerCase();
+      var tagOk = currentTag === '全部' || tags.indexOf(currentTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || title.toLowerCase().indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyBox.classList.toggle('show', visible === 0);
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      currentTag = btn.getAttribute('data-tag');
+      tagBtns.forEach(function(b){
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ans = q.nextElementSibling;
+      if(ans) ans.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+    var logo = document.querySelector('.logo');
+    if(logo) logo.focus({preventScroll:true});
+  });
+
+  /* 合作咨询弹窗 */
+  var mask = document.getElementById('contactMask');
+  var openBtn = document.getElementById('openContact');
+  var closeBtn = document.getElementById('closeContact');
+  var form = document.getElementById('contactForm');
+
+  function openModal(){
+    mask.classList.add('show');
+    var first = document.getElementById('cName');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    if(openBtn) openBtn.focus();
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    showToast('需求已提交，精九传媒将在一个工作日内联系你');
+  });
+
+  /* 图片加载失败保底 */
+  Array.prototype.forEach.call(document.images, function(img){
+    img.addEventListener('error', function(){
+      if(!img.dataset.fallbackDone){
+        img.dataset.fallbackDone = '1';
+        img.src = 'https://images.unsplash.com/photo-1487017159836-4e23ece2e4cf?auto=format&fit=crop&w=1000&q=60';
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
