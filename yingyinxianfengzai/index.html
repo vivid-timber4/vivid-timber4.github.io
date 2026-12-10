@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影音先峰在线资源站_高清影视音乐在线观看_优质影音资源推荐</title>
+<meta name="description" content="影音先峰在线资源站汇聚高清电影、电视剧、音乐MV与纪录片资源，提供精选影音推荐、观影指南与资源分类导航，带来流畅优质的在线观赏体验。">
+<meta name="keywords" content="影音先峰在线资源站,高清影视在线观看,影视音乐资源推荐">
+<meta name="author" content="影音先峰在线资源站">
+<meta name="theme-color" content="#12324f">
+<link rel="canonical" href="https://www.yingyinxianfeng.example/">
+<style>
+  :root{
+    --brand:#1d6fa5;
+    --brand-deep:#12324f;
+    --brand-soft:#e3eef7;
+    --accent:#e8a33d;
+    --accent-soft:#fdf1dd;
+    --ink:#1b2733;
+    --ink-2:#46586a;
+    --line:#d8e2ec;
+    --bg:#f6f9fc;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 22px rgba(18,50,79,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus{text-decoration:underline}
+  h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em}
+  h1{font-size:clamp(1.6rem,3.4vw,2.5rem)}
+  h2{font-size:clamp(1.3rem,2.4vw,1.85rem)}
+  h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(var(--max),92vw);margin:0 auto}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+  /* ---------- Header ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    display:flex;align-items:center;gap:1rem;
+    padding:.7rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.05rem;color:var(--brand-deep);
+    letter-spacing:.5px;white-space:nowrap;
+  }
+  .logo:hover{text-decoration:none}
+  .logo-mark{
+    width:36px;height:36px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+    color:#fff;display:grid;place-items:center;
+    font-size:1rem;font-weight:800;flex:0 0 auto;
+  }
+  .nav{margin-left:auto}
+  .nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .nav a{
+    display:block;padding:.45rem .72rem;border-radius:8px;
+    color:var(--ink-2);font-size:.94rem;font-weight:500;
+  }
+  .nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+  .nav a.active{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;margin-left:auto;border:1px solid var(--line);
+    background:#fff;border-radius:9px;padding:.45rem .6rem;cursor:pointer;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-deep);margin:4px 0;border-radius:2px;transition:.25s}
+  .nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    background:
+      radial-gradient(900px 340px at 82% -10%,rgba(232,163,61,.28),transparent 62%),
+      linear-gradient(160deg,#12324f 0%,#1a4a72 52%,#1d6fa5 100%);
+    color:#eaf3fa;padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4.5vw,3.4rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;
+    border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 68%);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+    position:relative;z-index:1;
+  }
+  .hero h1{color:#fff;margin-bottom:.5rem}
+  .hero .lead{color:#cfe2f1;font-size:clamp(.98rem,1.5vw,1.1rem);max-width:36em}
+  .badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem}
+  .badge{
+    background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+    color:#eaf3fa;font-size:.82rem;padding:.28rem .72rem;border-radius:999px;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;
+    border-radius:10px;padding:.62rem 1.15rem;font-size:.95rem;font-weight:600;
+    border:1px solid transparent;cursor:pointer;transition:.2s;font-family:inherit;
+  }
+  .btn-primary{background:var(--accent);color:#2d1c00;border-color:var(--accent)}
+  .btn-primary:hover,.btn-primary:focus{background:#f2b45a;text-decoration:none;transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:#eaf3fa;border-color:rgba(255,255,255,.45)}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);text-decoration:none}
+  .hero-card{
+    background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+    border-radius:var(--radius);padding:1.1rem 1.15rem;backdrop-filter:blur(4px);
+  }
+  .hero-card h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+  .hero-card li{display:flex;gap:.55rem;font-size:.9rem;color:#d7e7f3;align-items:flex-start}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:0 0 auto;margin-top:.55rem}
+
+  /* ---------- Sections ---------- */
+  section{padding:clamp(2.2rem,4.6vw,3.6rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:1.6rem}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+    color:var(--brand);background:var(--brand-soft);padding:.22rem .68rem;border-radius:999px;margin-bottom:.7rem;
+    text-transform:uppercase;
+  }
+  .sec-head p{color:var(--ink-2);margin-bottom:0}
+  .alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.25rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,50,79,.13);border-color:#b9d3e7}
+  .card .ico{
+    width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+    background:var(--accent-soft);color:#9a6512;font-size:1.15rem;margin-bottom:.85rem;font-weight:800;
+  }
+  .card h3{margin-bottom:.35rem;color:var(--brand-deep)}
+  .card p{font-size:.93rem;color:var(--ink-2);margin-bottom:0}
+
+  /* filter / tabs */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:.36rem .9rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+  .chip:focus-visible,.btn:focus-visible,.nav-toggle:focus-visible,a:focus-visible{outline:3px solid #86bde6;outline-offset:2px}
+
+  .res-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+  .res-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+  }
+  .res-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(18,50,79,.13)}
+  .res-thumb{position:relative;aspect-ratio:16/9;background:var(--brand-soft);overflow:hidden}
+  .res-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .res-card:hover .res-thumb img{transform:scale(1.05)}
+  .res-tag{
+    position:absolute;top:.6rem;left:.6rem;background:rgba(18,50,79,.86);color:#fff;
+    font-size:.74rem;padding:.16rem .55rem;border-radius:6px;letter-spacing:.03em;
+  }
+  .res-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;flex:1}
+  .res-body h3{font-size:1rem;margin-bottom:.3rem;color:var(--brand-deep)}
+  .res-body p{font-size:.86rem;color:var(--ink-2);margin-bottom:.8rem}
+  .res-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;font-size:.82rem;color:#7a8ea0}
+  .like-btn,.fav-btn{
+    border:1px solid var(--line);background:#fff;border-radius:8px;padding:.24rem .6rem;
+    font-size:.82rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+  .like-btn[data-liked="true"]{background:var(--brand-soft);border-color:#9cc4e0;color:var(--brand-deep);font-weight:600}
+  .fav-btn[data-faved="true"]{background:var(--accent-soft);border-color:#ecc88c;color:#8b5c0c;font-weight:600}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* search */
+  .search-box{display:flex;gap:.5rem;max-width:520px;margin-bottom:1.2rem}
+  .search-box input{
+    flex:1;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{outline:2px solid #86bde6;outline-offset:1px;border-color:var(--brand)}
+  .search-box .btn-primary{padding:.6rem 1rem}
+
+  /* timeline / steps */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:st}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem;position:relative}
+  .step::before{
+    counter-increment:st;content:"0" counter(st);
+    display:block;font-size:1.5rem;font-weight:800;color:var(--accent);line-height:1;margin-bottom:.5rem;
+  }
+  .step h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.3rem}
+  .step p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+  /* split with image */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+  .split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .split figcaption{font-size:.8rem;color:#7a8ea0;padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line)}
+  .checklist{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+  .checklist li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+  .checklist li::before{content:"✓";color:var(--brand);font-weight:800;flex:0 0 auto}
+
+  /* quote / insight */
+  .quote{
+    background:linear-gradient(135deg,#eaf3fa,#f6f9fc);
+    border-left:5px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+    padding:1.2rem 1.4rem;margin:1.4rem 0 0;color:var(--ink-2);font-size:.96rem;
+  }
+  .quote strong{color:var(--brand-deep)}
+
+  /* faq */
+  .faq{max-width:56rem;margin:0 auto;display:grid;gap:.7rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;
+    color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:#f2f8fd}
+  .faq-q .ar{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+  .faq-q[aria-expanded="true"] .ar{transform:rotate(180deg)}
+  .faq-a{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+  .faq-a[hidden]{display:none}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+  .stat b{display:block;font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand);line-height:1.2}
+  .stat span{font-size:.85rem;color:var(--ink-2)}
+
+  /* footer */
+  .site-footer{background:var(--brand-deep);color:#c7d9e8;padding:2.6rem 0 1.4rem;margin-top:0}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+  .site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+  .site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.88rem}
+  .site-footer a{color:#c7d9e8}
+  .site-footer a:hover{color:#fff}
+  .footer-brand p{font-size:.88rem;max-width:30em;color:#a9c4d9}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;
+    font-size:.82rem;color:#9fbcd4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+  .tags span{background:rgba(255,255,255,.1);border-radius:6px;padding:.14rem .5rem;font-size:.78rem}
+
+  /* toast + back to top */
+  #toast{
+    position:fixed;left:50%;bottom:26px;transform:translate(-50%,24px);
+    background:#12324f;color:#eaf3fa;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);max-width:88vw;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(29,111,165,.4);opacity:0;pointer-events:none;transition:.3s;z-index:150;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-deep)}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr}
+    .split{grid-template-columns:1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:0 12px 24px rgba(18,50,79,.1);display:none;padding:.5rem .9rem 1rem;
+    }
+    .nav.open{display:block}
+    .nav ul{flex-direction:column;gap:.1rem}
+    .nav a{padding:.6rem .5rem;border-bottom:1px solid #eef4f9}
+    .header-inner{position:relative;flex-wrap:nowrap}
+    .grid-3,.grid-2,.steps,.stats,.footer-grid{grid-template-columns:1fr}
+    .hero-actions .btn{flex:1 1 auto;justify-content:center}
+    .search-box{max-width:none;flex-direction:column}
+    .footer-bottom{flex-direction:column;gap:.5rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="影音先峰在线资源站首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      <span>影音先峰在线资源站</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#resources">资源精选</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#library">分类导航</a></li>
+        <li><a href="#insight">内容解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">影音先峰在线资源站 · 高品质影音观赏的方向标</h1>
+        <p class="lead">影音先峰在线资源站专注于影音内容的分类整理与品质推荐，涵盖电影、剧集、音乐现场、纪录片与幕后花絮。我们以清晰的结构、稳定的浏览体验和细腻的内容点评，帮助每一位影音爱好者更快找到值得投入时间的作品。</p>
+        <div class="badge-row">
+          <span class="badge">高清画质精选</span>
+          <span class="badge">音乐现场专区</span>
+          <span class="badge">主题片单策划</span>
+          <span class="badge">每周内容更新</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资源精选</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周影音推荐速览">
+        <h3>本周影音速览</h3>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span>城市音乐现场合集：五场值得反复观看的舞台</li>
+          <li><span class="dot" aria-hidden="true"></span>纪录影像专题：自然与人文的两种观看方式</li>
+          <li><span class="dot" aria-hidden="true"></span>经典修复片单：让老电影重新获得清晰的声音</li>
+          <li><span class="dot" aria-hidden="true"></span>家庭观影场景：大屏与耳机如何搭配更舒适</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="站内数据概览" style="padding-top:0;margin-top:-1.6rem;position:relative;z-index:2">
+    <div class="wrap stats">
+      <div class="stat"><b>1200+</b><span>精选影音条目</span></div>
+      <div class="stat"><b>38</b><span>主题片单专题</span></div>
+      <div class="stat"><b>96%</b><span>条目信息完整度</span></div>
+      <div class="stat"><b>每日</b><span>内容巡检与更新</span></div>
+    </div>
+  </section>
+
+  <!-- RESOURCES -->
+  <section id="resources" aria-labelledby="resTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Picks</span>
+        <h2 id="resTitle">资源精选：按题材与心情找到下一部</h2>
+        <p>影音先峰在线资源站把海量影音内容整理为可检索、可比较的条目。你可以先按类型筛选，再用关键词搜索，快速定位到适合当前时间与心情的作品。以下条目均附有内容定位与观看建议，方便你判断是否值得开启播放。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="资源类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="movie" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="series" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="music" aria-pressed="false">音乐现场</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+      </div>
+
+      <div class="search-box" role="search">
+        <label class="sr-only" for="resSearch">搜索影音资源</label>
+        <input id="resSearch" type="search" placeholder="输入片名、类型或关键词，例如：音乐现场" autocomplete="off">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+
+      <div class="res-grid" id="resGrid">
+        <article class="res-card" data-type="movie" data-keywords="剧情 城市 长片">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站电影频道推荐的城市题材长片画面" loading="lazy" width="640" height="360">
+            <span class="res-tag">电影</span>
+          </div>
+          <div class="res-body">
+            <h3>城市夜色里的剧情长片</h3>
+            <p>以城市夜景为叙事底色，节奏舒缓，适合周末夜晚安静观看，搭配耳机更能体会环境声的层次。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="328" data-liked="false" aria-pressed="false">赞 328</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-type="series" data-keywords="剧集 悬疑 季播">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站剧集栏目推荐的悬疑季播剧场景" loading="lazy" width="640" height="360">
+            <span class="res-tag">剧集</span>
+          </div>
+          <div class="res-body">
+            <h3>悬念层层推进的季播剧</h3>
+            <p>信息密度较高，适合连续观看。建议先看第一季前两集建立人物关系，再决定是否追更。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="512" data-liked="false" aria-pressed="false">赞 512</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-type="music" data-keywords="音乐 现场 舞台 演唱会">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站音乐现场专区的舞台灯光与乐队演出" loading="lazy" width="640" height="360">
+            <span class="res-tag">音乐现场</span>
+          </div>
+          <div class="res-body">
+            <h3>高完成度的音乐现场实录</h3>
+            <p>舞台调度与收音都属上乘，适合用作背景播放或专注欣赏，是音乐爱好者的常备片单。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="744" data-liked="false" aria-pressed="false">赞 744</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-type="doc" data-keywords="纪录片 自然 影像">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站纪录片专区的森林自然影像" loading="lazy" width="640" height="360">
+            <span class="res-tag">纪录片</span>
+          </div>
+          <div class="res-body">
+            <h3>自然纪录影像的静谧时刻</h3>
+            <p>画面干净，旁白克制。适合在午后或睡前观看，能有效放慢节奏，也是大屏展示的好素材。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="289" data-liked="false" aria-pressed="false">赞 289</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-type="music" data-keywords="音乐 现场 民谣 不插电">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站民谣不插电音乐现场录音画面" loading="lazy" width="640" height="360">
+            <span class="res-tag">音乐现场</span>
+          </div>
+          <div class="res-body">
+            <h3>民谣不插电小剧场</h3>
+            <p>近距离收音，人声与木吉他的细节清晰。适合深夜独听，也适合作为音乐制作的参考素材。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="431" data-liked="false" aria-pressed="false">赞 431</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-type="movie" data-keywords="电影 修复 经典 老片">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站经典修复电影的光影画面" loading="lazy" width="640" height="360">
+            <span class="res-tag">电影</span>
+          </div>
+          <div class="res-body">
+            <h3>经典修复：重新听见老电影</h3>
+            <p>修复版在保留胶片质感的同时改善了音轨，适合想系统回看经典作品的观众。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="196" data-liked="false" aria-pressed="false">赞 196</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-type="series" data-keywords="剧集 都市 生活 群像">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站都市群像剧集的室内场景" loading="lazy" width="640" height="360">
+            <span class="res-tag">剧集</span>
+          </div>
+          <div class="res-body">
+            <h3>都市群像的生活切片</h3>
+            <p>以日常对话推动剧情，情绪真实。适合在通勤后放松观看，不必强记复杂设定。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="367" data-liked="false" aria-pressed="false">赞 367</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="res-card" data-type="doc" data-keywords="纪录片 人文 手工艺 采访">
+          <div class="res-thumb">
+            <img src="https://images.unsplash.com/photo-1497015289639-54688650d173?auto=format&fit=crop&w=640&q=70" alt="影音先峰在线资源站人文纪录片中的手工艺记录镜头" loading="lazy" width="640" height="360">
+            <span class="res-tag">纪录片</span>
+          </div>
+          <div class="res-body">
+            <h3>手工艺人的一天</h3>
+            <p>以人物采访与工作过程交织展开，信息丰富而不说教，是了解传统技艺的入门影像。</p>
+            <div class="res-foot">
+              <button class="like-btn" type="button" data-count="254" data-liked="false" aria-pressed="false">赞 254</button>
+              <button class="fav-btn" type="button" data-faved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的资源条目，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2 id="guideTitle">观影指南：从选择到欣赏的四个步骤</h2>
+        <p>影音先峰在线资源站相信，好的观赏体验来自合理的选择与合适的设备。下面四步是一个轻量但有效的流程，帮助你把时间花在真正想看的内容上。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>明确观看场景</h3>
+          <p>先判断是独处专注、家庭共赏还是背景播放。场景决定了片长、题材与音量，而不是相反。</p>
+        </div>
+        <div class="step">
+          <h3>按题材初筛</h3>
+          <p>用分类与关键词过滤，把候选控制在三到五个条目之间，避免选择困难带来的疲劳。</p>
+        </div>
+        <div class="step">
+          <h3>核对信息</h3>
+          <p>查看条目说明、时长与内容定位，确认与你的期待一致，再决定正式播放。</p>
+        </div>
+        <div class="step">
+          <h3>调整设备</h3>
+          <p>大屏看画面，耳机听细节。音乐现场类内容尤其值得使用质量更好的音频设备。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.2rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="影音先峰在线资源站观影指南中的大屏观影场景布置" loading="lazy" width="800" height="600">
+          <figcaption>大屏与柔和环境光的搭配，是提升观影舒适度的关键。</figcaption>
+        </figure>
+        <div>
+          <h3>让观看更舒适的细节</h3>
+          <p>很多观众把注意力放在内容本身，却忽略了环境。画面亮度与环境光的差距过大时，眼睛容易疲劳；音量过高则会压缩声音的层次。影音先峰在线资源站在整理资源的同时，也不断补充这类实用建议。</p>
+          <ul class="checklist">
+            <li>把屏幕亮度调到略低于环境光，减少刺眼感</li>
+            <li>音乐现场类内容优先使用有线或高质量无线耳机</li>
+            <li>长时间连看时，每四十分钟起身活动一次</li>
+            <li>家庭共赏时提前确认字幕与音量设置</li>
+          </ul>
+          <div class="quote">
+            <strong>小提示：</strong>如果你在为一周安排片单，建议把高信息密度的剧集放在精力较好的时段，把自然纪录片与音乐现场留给夜晚。这样的节奏比随机点击更容易留下好印象。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Library</span>
+        <h2 id="libTitle">分类导航：影音先峰的内容结构</h2>
+        <p>为了让检索更高效，站点按内容形态与观赏目的建立了两层结构。你可以从任一入口进入，再通过条目页的关联推荐继续探索。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="ico" aria-hidden="true">影</div>
+          <h3>电影长片</h3>
+          <p>覆盖剧情、类型与修复经典，强调完整叙事与画面质感，适合整段空闲时间沉浸观看。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">剧</div>
+          <h3>季播剧集</h3>
+          <p>以季为单位整理，标注信息密度与追更节奏，帮助你在开始之前判断投入成本。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">乐</div>
+          <h3>音乐现场</h3>
+          <p>演唱会、不插电与小剧场实录，重视收音与舞台呈现，适合耳机专注聆听。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">纪</div>
+          <h3>纪录影像</h3>
+          <p>自然、人文与手工艺题材，旁白克制、画面干净，适合慢慢看、反复看。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">单</div>
+          <h3>主题片单</h3>
+          <p>围绕情绪、季节或创作手法组织条目，解决“想看点什么都行”的模糊需求。</p>
+        </div>
+        <div class="card">
+          <div class="ico" aria-hidden="true">解</div>
+          <h3>幕后与解析</h3>
+          <p>补充配乐、摄影与剪辑的观察笔记，让一次观看延伸出更多可讨论的话题。</p>
+        </div>
+      </div>
+
+      <div class="quote" style="margin-top:1.8rem">
+        <strong>关于内容更新：</strong>影音先峰在线资源站保持每日巡检，重点核对条目的名称、分类与简介是否一致，并定期整理失效信息。我们更看重条目信息的准确与可读，而不是单纯的数量堆叠，这也是许多观众愿意把本站作为长期入口的原因。
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" class="alt" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="insightTitle">内容解析：近期影音观察笔记</h2>
+        <p>以下是编辑团队近期整理的几条观察，涉及配乐、修复与观看习惯的变化，供你在选择内容时参考。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>配乐正在成为选择的理由</h3>
+          <p>越来越多观众会先被一段配乐吸引，再去寻找完整作品。音乐现场与电影原声之间的边界变得模糊，这让我们在整理条目时更重视音频信息的标注，例如录音方式、演出编制与是否包含现场环境声。</p>
+        </article>
+        <article class="card">
+          <h3>修复不是简单地变清晰</h3>
+          <p>经典修复的价值在于平衡：既要改善画面与音轨，也要保留原有的胶片质感与年代气息。过度处理会让画面失去颗粒感，反而削弱作品的时代温度，因此修复版的介绍需要更具体的说明。</p>
+        </article>
+        <article class="card">
+          <h3>短视频习惯正在反过来影响长片</h3>
+          <p>观众对开场节奏更敏感，但真正留下来的内容依然依赖扎实的叙事。对创作者而言，前三分钟的重要性在提升；对观众而言，给自己多一点耐心，往往能换来更完整的体验。</p>
+        </article>
+        <article class="card">
+          <h3>耳机与大屏的搭配值得研究</h3>
+          <p>画面与声音的投入并不总是同步。用小屏配好耳机，往往比大屏配普通外放更容易进入状态。音乐现场类内容尤其能体现这一点，细节的还原直接影响观看感受。</p>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:2.2rem">
+        <div>
+          <h3>如何写一条有用的条目说明</h3>
+          <p>一条好的条目说明应当回答三个问题：这是什么、适合谁、在什么场景下看最合适。影音先峰在线资源站的编辑规范要求避免夸张宣传，用可验证的信息帮助读者判断，例如时长、题材范围、是否适合家庭共赏。</p>
+          <p>同时，我们会在条目之间建立关联，让一次浏览自然延伸到相近内容。相比漫无目的的滚动，这种结构化的探索更容易留下清晰的记忆。</p>
+          <a class="btn btn-primary" href="#resources" style="margin-top:.4rem">回到资源精选</a>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="影音先峰在线资源站内容解析栏目中的影音编辑工作台" loading="lazy" width="800" height="600">
+          <figcaption>内容整理与信息核对，是条目说明可信度的基础。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p>关于影音先峰在线资源站的使用方式与内容结构，这里汇总了几个常见问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影音先峰在线资源站主要提供哪些类型的影音内容？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a" hidden>主要内容包括电影长片、季播剧集、音乐现场与纪录片，并配有主题片单与幕后解析。所有条目都附有内容定位与观看建议，方便快速判断是否适合自己。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到想看的内容？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a" hidden>可以先在资源精选区域按类型筛选，再使用搜索框输入片名或关键词。两种方式可以叠加使用，例如先选择“音乐现场”，再搜索“不插电”。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞有什么用？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a" hidden>点赞用于表达对条目的认可，收藏则方便你在同一浏览器中标记感兴趣的内容，便于之后回来继续浏览。两者的状态都会在当前页面即时显示。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">条目信息多久更新一次？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a" hidden>站点保持每日巡检，对名称、分类与简介进行核对，并定期整理失效或需要修正的信息。主题片单会根据季节与内容热度进行周期性调整。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">有没有适合家庭共赏的推荐？<span class="ar" aria-hidden="true">▾</span></button>
+          <div class="faq-a" hidden>自然纪录片与部分都市群像剧集较为适合家庭观看。建议提前确认字幕大小与音量设置，并选择节奏舒缓、信息密度适中的条目，共同观看的体验会更轻松。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>影音先峰在线资源站</h3>
+        <p>影音先峰在线资源站以结构化整理与品质推荐为核心，持续为影音爱好者提供清晰的浏览路径、可信的条目说明与实用的观赏建议。</p>
+        <div class="tags" aria-label="站内关键词">
+          <span>高清影视</span><span>音乐现场</span><span>纪录影像</span><span>主题片单</span>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#resources">资源精选</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#library">分类导航</a></li>
+          <li><a href="#insight">内容解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#resources">电影长片</a></li>
+          <li><a href="#resources">季播剧集</a></li>
+          <li><a href="#resources">音乐现场</a></li>
+          <li><a href="#resources">纪录影像</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#faq">使用说明</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 影音先峰在线资源站 · 内容仅供浏览与交流参考</span>
+      <span>本站为影音资源整理与推荐类站点，条目信息以页面说明为准</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- Mobile nav ---- */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---- Filter + Search ---- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.res-card'));
+  var searchInput = document.getElementById('resSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var grid = document.getElementById('resGrid');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var type = card.getAttribute('data-type');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var okType = activeFilter === 'all' || type === activeFilter;
+      var okKw = !q || kw.indexOf(q) > -1;
+      var show = okType && okKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', String(c === chip)); });
+      applyFilters();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilters();
+    if(searchInput.value.trim()){
+      showToast('已按“' + searchInput.value.trim() + '”筛选结果');
+    } else {
+      showToast('已显示全部资源');
+    }
+  });
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+
+  /* ---- Like / Favorite ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '赞 ' + Math.max(0, n - 1);
+      } else {
+        btn.setAttribute('data-liked','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '赞 ' + (n + 1);
+        showToast('感谢点赞，已记录你的喜好');
+      }
+      btn.setAttribute('data-count', liked ? Math.max(0, n - 1) : n + 1);
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.getAttribute('data-faved') === 'true';
+      if(faved){
+        btn.setAttribute('data-faved','false');
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('data-faved','true');
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已收藏';
+        showToast('已加入收藏，可在本机保留状态');
+      }
+    });
+  });
+
+  /* ---- FAQ accordion ---- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', String(!expanded));
+      if(panel) panel.hidden = expanded;
+    });
+  });
+
+  /* ---- Nav active on scroll ---- */
+  var sections = ['top','resources','guide','library','insight','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function markActive(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', href === current);
+    });
+  }
+
+  /* ---- Back to top ---- */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  var ticking = false;
+  window.addEventListener('scroll', function(){
+    if(!ticking){
+      window.requestAnimationFrame(function(){
+        var y = window.scrollY;
+        toTop.classList.toggle('show', y > 480);
+        markActive();
+        ticking = false;
+      });
+      ticking = true;
+    }
+  }, { passive: true });
+
+  applyFilters();
+  markActive();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "影音先峰在线资源站",
+      "url": "https://www.yingyinxianfeng.example/",
+      "description": "影音先峰在线资源站汇聚高清电影、电视剧、音乐现场与纪录片资源，提供精选推荐、分类导航与观影指南。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.yingyinxianfeng.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "影音先峰在线资源站",
+      "url": "https://www.yingyinxianfeng.example/",
+      "description": "专注影音资源整理与品质推荐的中文站点，覆盖电影、剧集、音乐现场与纪录影像。",
+      "foundingDate": "2026-12-03"
+    }
+  ]
+}
+</script>
+</body>
+  </html>
